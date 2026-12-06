@@ -38,7 +38,7 @@ jobs:
           gradle-version: "8.9"
 
       - name: Build APK
-        working-directory: project
+        working-directory: project/ctOS
         run: gradle assembleDebug
 
       - name: Upload APK
